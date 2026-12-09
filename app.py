@@ -458,7 +458,30 @@ st.markdown("""
 }
 
 h2, h3 {
+   
+/* Streamlit top header */
+header[data-testid="stHeader"] {
+    background: #102820 !important;
+}
+
+/* Dashboard info and sidebar status boxes */
+div[data-testid="stAlert"] {
+    background: #193D32 !important;
+    border: 1px solid #456354 !important;
+    border-radius: 10px !important;
+}
+
+/* Alert text color */
+div[data-testid="stAlert"] p {
+    color: #F3F0E6 !important;
+}
+
+/* Alert icons */
+div[data-testid="stAlert"] svg {
     color: #C6A76B !important;
+    fill: #C6A76B !important;
+}
+
 }
 </style>
 
