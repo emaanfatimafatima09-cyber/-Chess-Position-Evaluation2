@@ -457,35 +457,48 @@ st.markdown("""
     color: #102820;
 }
 
-h2, h3 {
    
-/* Streamlit top header */
-header[data-testid="stHeader"] {
-    background: #102820 !important;
+
+h2, h3 {
+    color: #C6A76B !important;
 }
 
-/* Dashboard info and sidebar status boxes */
-div[data-testid="stAlert"] {
-    background: #193D32 !important;
+/* TOP WHITE HEADER */
+header[data-testid="stHeader"],
+[data-testid="stToolbar"] {
+    background-color: #102820 !important;
+}
+
+/* INFO AND SUCCESS BOXES */
+[data-testid="stAlert"],
+[data-testid="stAlert"] > div {
+    background-color: #193D32 !important;
     border: 1px solid #456354 !important;
     border-radius: 10px !important;
 }
 
-/* Alert text color */
-div[data-testid="stAlert"] p {
+/* ALERT TEXT */
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span {
     color: #F3F0E6 !important;
 }
 
-/* Alert icons */
-div[data-testid="stAlert"] svg {
+/* ALERT ICON */
+[data-testid="stAlert"] svg {
     color: #C6A76B !important;
-    fill: #C6A76B !important;
 }
 
+/* SIDEBAR MODEL STATUS */
+[data-testid="stSidebar"] [data-testid="stAlert"] {
+    background-color: #193D32 !important;
+    color: #F3F0E6 !important;
 }
+
 </style>
 
 """, unsafe_allow_html=True)
+
+
 
 
 # =====================================================
