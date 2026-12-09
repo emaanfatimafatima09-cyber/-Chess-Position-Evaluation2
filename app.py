@@ -855,31 +855,24 @@ elif page == "Model Information":
         "using features extracted from FEN notation."
     )
 
-    if MODEL_PATH.exists():
+   
+    try:
+        model = load_model()
 
-        try:
+        st.success("Model loaded successfully.")
 
-            model = load_model()
+        if hasattr(model, "n_features_in_"):
+            st.write(
+                f"Model Expected Features: {model.n_features_in_}"
+            )
 
-            st.success("Model loaded successfully.")
+        if hasattr(model, "classes_"):
+            st.write(
+                f"Model Classes: {list(model.classes_)}"
+            )
 
-            if hasattr(model, "n_features_in_"):
-                st.write(
-                    f"Model Expected Features: {model.n_features_in_}"
-                )
-
-            if hasattr(model, "classes_"):
-                st.write(
-                    f"Model Classes: {list(model.classes_)}"
-                )
-
-        except Exception as error:
-
-            st.error(f"Model loading failed: {error}")
-
-    else:
-
-        st.warning("Model file is not available.")
+    except Exception as error:
+        st.error(f"Model loading failed: {error}")
 
 
 # =====================================================
