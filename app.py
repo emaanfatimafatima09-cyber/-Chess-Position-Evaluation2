@@ -494,6 +494,11 @@ header[data-testid="stHeader"],
     color: #F3F0E6 !important;
 }
 
+/* Space between feature cards and info box */
+[data-testid="stMain"] [data-testid="stAlert"] {
+    margin-top: 18px !important;
+}
+
 </style>
 
 """, unsafe_allow_html=True)
