@@ -503,7 +503,22 @@ header[data-testid="stHeader"],
 [data-testid="stMain"] [data-testid="stAlert"] {
     margin-top: 18px !important;
 }
+/* SIDEBAR ARROW - ALWAYS WHITE */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
 
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+    opacity: 1 !important;
+}
 </style>
 
 
@@ -528,9 +543,8 @@ with st.sidebar:
         "NAVIGATION",
         [
             "Dashboard",
-            "Position Analysis",
-            "Model Information",
-            "About Project"
+            "Position Analysis"
+           
         ]
     )
 
@@ -881,83 +895,6 @@ elif page == "Position Analysis":
         except Exception as error:
 
             st.error(f"Prediction failed: {error}")
-
-
-# =====================================================
-# 10. MODEL INFORMATION PAGE
-# =====================================================
-
-elif page == "Model Information":
-
-    st.markdown("### Model Details")
-
-    st.markdown("""
-    <div class="section-card">
-        <h3>ExtraTrees Classifier</h3>
-        <p>Model Type: Supervised Machine Learning</p>
-        <p>Algorithm: Tuned ExtraTrees Classifier</p>
-        <p>Input Features: 834</p>
-        <p>Output Classes: 3</p>
-        <p>Prediction Method: Classification</p>
-    </div>
-    """, unsafe_allow_html=True)
-
-    st.info(
-        "The model predicts chess position categories "
-        "using features extracted from FEN notation."
-    )
-
-   
-    try:
-        model = load_model()
-
-        st.success("Model loaded successfully.")
-
-        if hasattr(model, "n_features_in_"):
-            st.write(
-                f"Model Expected Features: {model.n_features_in_}"
-            )
-
-        if hasattr(model, "classes_"):
-            st.write(
-                f"Model Classes: {list(model.classes_)}"
-            )
-
-    except Exception as error:
-        st.error(f"Model loading failed: {error}")
-
-
-# =====================================================
-# 11. ABOUT PROJECT PAGE
-# =====================================================
-
-elif page == "About Project":
-
-    st.markdown("### About This Project")
-
-    st.markdown("""
-    <div class="section-card">
-
-        <h3>Chess Position Evaluation Using Machine Learning</h3>
-
-        <p>
-        This project uses a trained ExtraTrees Classifier
-        to evaluate chess positions.
-        </p>
-
-        <p>
-        Developed using Python, Streamlit, NumPy,
-        Joblib, Python-Chess and Scikit-learn.
-        </p>
-
-        <p>Three Prediction Categories:</p>
-
-        <p>♟ Black Winning</p>
-        <p>♟ Balanced</p>
-        <p>♟ White Winning</p>
-
-    </div>
-    """, unsafe_allow_html=True)
 
 
 # =====================================================
