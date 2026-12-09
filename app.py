@@ -381,70 +381,93 @@ def predict_position(fen):
 # 5. CSS STYLING
 # =====================================================
 
+
+# =====================================================
+# 5. CSS STYLING
+# =====================================================
+
 st.markdown("""
 
 <style>
+
+/* MAIN DASHBOARD - WHITE BACKGROUND */
 .stApp {
-    background: #102820;
-    color: #F3F0E6;
+    background: #FFFFFF !important;
+    color: #000000 !important;
 }
 
+/* MAIN AREA TEXT - BLACK */
+[data-testid="stMain"],
+[data-testid="stMain"] p,
+[data-testid="stMain"] span,
+[data-testid="stMain"] label,
+[data-testid="stMain"] li {
+    color: #000000;
+}
+
+/* SIDEBAR - DARK GREEN */
 [data-testid="stSidebar"] {
-    background: #193D32;
+    background: #193D32 !important;
 }
 
 [data-testid="stSidebar"] * {
     color: #F3F0E6;
 }
 
+/* MAIN TITLE */
 .main-title {
-    color: #C6A76B;
+    color: #102820 !important;
     font-size: 34px;
     font-weight: 800;
 }
 
 .subtitle {
-    color: #A9B9AA;
+    color: #555555 !important;
     font-size: 14px;
 }
 
+/* SECTION CARDS */
 .section-card {
-    background: #193D32;
+    background: #F7F7F2;
+    color: #000000;
     padding: 22px;
     border-radius: 15px;
-    border: 1px solid #456354;
+    border: 1px solid #DDDDDD;
     margin-bottom: 15px;
 }
 
+/* METRIC CARDS */
 .metric-card {
-    background: #193D32;
+    background: #F7F7F2;
     padding: 18px;
     border-radius: 12px;
-    border: 1px solid #456354;
+    border: 1px solid #DDDDDD;
     text-align: center;
 }
 
 .metric-title {
-    color: #A9B9AA;
+    color: #444444 !important;
     font-size: 13px;
 }
 
 .metric-value {
-    color: #C6A76B;
+    color: #102820 !important;
     font-size: 23px;
     font-weight: bold;
 }
 
+/* TEXT AREA */
 .stTextArea textarea {
-    background: #F3F0E6 !important;
-    color: #102820 !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
     border: 2px solid #C6A76B !important;
     border-radius: 10px !important;
 }
 
+/* BUTTONS */
 .stButton button {
     background: #C6A76B;
-    color: #102820;
+    color: #102820 !important;
     border-radius: 9px;
     border: none;
     font-weight: bold;
@@ -454,33 +477,32 @@ st.markdown("""
 
 .stButton button:hover {
     background: #E0C58F;
-    color: #102820;
+    color: #102820 !important;
 }
 
-   
-
-h2, h3 {
-    color: #C6A76B !important;
+/* HEADINGS */
+h1, h2, h3, h4 {
+    color: #102820 !important;
 }
 
-/* TOP WHITE HEADER */
+/* TOP HEADER */
 header[data-testid="stHeader"],
 [data-testid="stToolbar"] {
-    background-color: #102820 !important;
+    background-color: #FFFFFF !important;
 }
 
 /* INFO AND SUCCESS BOXES */
 [data-testid="stAlert"],
 [data-testid="stAlert"] > div {
-    background-color: #193D32 !important;
-    border: 1px solid #456354 !important;
+    background-color: #F7F7F2 !important;
+    border: 1px solid #DDDDDD !important;
     border-radius: 10px !important;
 }
 
 /* ALERT TEXT */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] span {
-    color: #F3F0E6 !important;
+    color: #000000 !important;
 }
 
 /* ALERT ICON */
@@ -494,7 +516,7 @@ header[data-testid="stHeader"],
     color: #F3F0E6 !important;
 }
 
-/* Space between feature cards and info box */
+/* SPACE BETWEEN CARDS AND INFO BOX */
 [data-testid="stMain"] [data-testid="stAlert"] {
     margin-top: 18px !important;
 }
@@ -502,6 +524,7 @@ header[data-testid="stHeader"],
 </style>
 
 """, unsafe_allow_html=True)
+
 
 
 
