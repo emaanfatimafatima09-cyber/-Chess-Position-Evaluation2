@@ -29,15 +29,19 @@ CLASS_NAMES = [
 
 PIECES = "PNBRQKpnbrqk"
 
+
+from huggingface_hub import hf_hub_download
+
 @st.cache_resource
 def load_model():
-    if not MODEL_PATH.exists():
-        raise FileNotFoundError(
-            "Model file not found. Keep chess_extra_trees_model.joblib "
-            "in the same folder as app.py."
-        )
+    model_path = hf_hub_download(
+        repo_id="Emanyyyy/chessevaluation2",
+        filename="chess_extra_trees_model.joblib",
+        repo_type="model"
+    )
 
-    return joblib.load(MODEL_PATH)
+    return joblib.load(model_path)
+
 
 
 # =====================================================
