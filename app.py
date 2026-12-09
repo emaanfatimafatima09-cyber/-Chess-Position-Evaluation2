@@ -520,6 +520,16 @@ header[data-testid="stHeader"],
     color: white !important;
     opacity: 1 !important;
 }
+/* Make the hidden sidebar expand button visible */
+[data-testid="stAppViewContainer"] button[kind="header"],
+[data-testid="stAppViewContainer"] button[kind="header"] svg,
+[data-testid="stAppViewContainer"] button[kind="header"] svg path {
+    color: white !important;
+    fill: white !important;
+    stroke: white !important;
+    opacity: 1 !important;
+    filter: brightness(0) invert(1) !important;
+}
 </style>
 
 """, unsafe_allow_html=True)
