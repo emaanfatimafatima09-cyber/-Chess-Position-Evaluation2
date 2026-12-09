@@ -506,16 +506,14 @@ header[data-testid="stHeader"],
 
 
 
-/* Make the hidden sidebar expand button visible */
-[data-testid="stAppViewContainer"] button[kind="header"],
-[data-testid="stAppViewContainer"] button[kind="header"] svg,
-[data-testid="stAppViewContainer"] button[kind="header"] svg path {
-    color: white !important;
-    fill: white !important;
-    stroke: white !important;
+/* FIX STREAMLIT SIDEBAR ARROW */
+[data-testid="stSidebarCollapsedControl"] span[data-testid="stIconMaterial"],
+[data-testid="stSidebarCollapseButton"] span[data-testid="stIconMaterial"] {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
     opacity: 1 !important;
-    filter: brightness(0) invert(1) !important;
 }
+
 </style>
 
 """, unsafe_allow_html=True)
