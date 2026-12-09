@@ -505,28 +505,20 @@ header[data-testid="stHeader"],
 }
 
 
-/* SIDEBAR COLLAPSE ARROW - ALWAYS WHITE */
+/* FORCE SIDEBAR ARROW TO WHITE */
 
-[data-testid="stSidebarCollapsedControl"],
-[data-testid="stSidebarCollapsedControl"] button,
-button[data-testid="stSidebarCollapsedControl"] {
-    color: #FFFFFF !important;
-    background-color: transparent !important;
+[data-testid="stHeader"] button[data-testid="stSidebarCollapsedControl"] svg,
+[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"] svg,
+[data-testid="stHeader"] button[data-testid="stExpandSidebarButton"] svg {
+    filter: brightness(0) invert(1) !important;
     opacity: 1 !important;
 }
 
-[data-testid="stSidebarCollapsedControl"] svg,
-[data-testid="stSidebarCollapsedControl"] svg path {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
-    stroke: #FFFFFF !important;
+[data-testid="stHeader"] button[data-testid="stSidebarCollapsedControl"],
+[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"],
+[data-testid="stHeader"] button[data-testid="stExpandSidebarButton"] {
+    color: white !important;
     opacity: 1 !important;
-}
-
-[data-testid="stSidebarCollapsedControl"]:hover,
-[data-testid="stSidebarCollapsedControl"] button:hover {
-    color: #FFFFFF !important;
-    background-color: transparent !important;
 }
 </style>
 
