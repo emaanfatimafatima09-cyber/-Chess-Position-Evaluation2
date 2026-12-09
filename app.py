@@ -389,6 +389,22 @@ def predict_position(fen):
 st.markdown("""
 
 <style>
+/* SIDEBAR ARROW - ALWAYS WHITE */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
+    opacity: 1 !important;
+}
 .stApp {
     background: #102820;
     color: #F3F0E6;
@@ -502,22 +518,6 @@ header[data-testid="stHeader"],
 /* Space between feature cards and info box */
 [data-testid="stMain"] [data-testid="stAlert"] {
     margin-top: 18px !important;
-}
-/* SIDEBAR ARROW - ALWAYS WHITE */
-[data-testid="stSidebarCollapseButton"],
-[data-testid="stSidebarCollapsedControl"],
-[data-testid="stSidebarCollapseButton"] button,
-[data-testid="stSidebarCollapsedControl"] button {
-    color: #FFFFFF !important;
-    opacity: 1 !important;
-}
-
-[data-testid="stSidebarCollapseButton"] svg,
-[data-testid="stSidebarCollapsedControl"] svg {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
-    stroke: #FFFFFF !important;
-    opacity: 1 !important;
 }
 </style>
 
