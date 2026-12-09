@@ -504,23 +504,30 @@ header[data-testid="stHeader"],
     margin-top: 18px !important;
 }
 
-/* SIDEBAR ARROW - ALWAYS WHITE */
-[data-testid="stSidebarCollapseButton"],
+
+/* SIDEBAR COLLAPSE ARROW - ALWAYS WHITE */
+
 [data-testid="stSidebarCollapsedControl"],
-[data-testid="stSidebarCollapseButton"] button,
-[data-testid="stSidebarCollapsedControl"] button {
+[data-testid="stSidebarCollapsedControl"] button,
+button[data-testid="stSidebarCollapsedControl"] {
     color: #FFFFFF !important;
+    background-color: transparent !important;
     opacity: 1 !important;
 }
 
-/* ARROW ICON WHITE */
-[data-testid="stSidebarCollapseButton"] svg,
 [data-testid="stSidebarCollapsedControl"] svg,
-header button[kind="header"] svg {
-    filter: brightness(0) invert(1) !important;
+[data-testid="stSidebarCollapsedControl"] svg path {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+    stroke: #FFFFFF !important;
     opacity: 1 !important;
 }
 
+[data-testid="stSidebarCollapsedControl"]:hover,
+[data-testid="stSidebarCollapsedControl"] button:hover {
+    color: #FFFFFF !important;
+    background-color: transparent !important;
+}
 </style>
 
 """, unsafe_allow_html=True)
