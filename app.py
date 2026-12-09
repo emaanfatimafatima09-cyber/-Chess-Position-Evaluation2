@@ -488,10 +488,13 @@ with st.sidebar:
     st.divider()
     st.markdown("### MODEL STATUS")
 
-    if MODEL_PATH.exists():
-        st.success("Model File Found")
-    else:
-        st.warning("Model File Missing")
+   
+    try:
+        load_model()
+        st.success("Hugging Face Model Connected")
+    except Exception as error:
+        st.warning("Model Connection Failed")
+
 
     st.caption("ExtraTrees Classifier")
     st.caption("834 Input Features")
