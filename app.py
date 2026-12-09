@@ -505,21 +505,7 @@ header[data-testid="stHeader"],
 }
 
 
-/* FORCE SIDEBAR ARROW TO WHITE */
 
-[data-testid="stHeader"] button[data-testid="stSidebarCollapsedControl"] svg,
-[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"] svg,
-[data-testid="stHeader"] button[data-testid="stExpandSidebarButton"] svg {
-    filter: brightness(0) invert(1) !important;
-    opacity: 1 !important;
-}
-
-[data-testid="stHeader"] button[data-testid="stSidebarCollapsedControl"],
-[data-testid="stHeader"] [data-testid="stSidebarCollapsedControl"],
-[data-testid="stHeader"] button[data-testid="stExpandSidebarButton"] {
-    color: white !important;
-    opacity: 1 !important;
-}
 /* Make the hidden sidebar expand button visible */
 [data-testid="stAppViewContainer"] button[kind="header"],
 [data-testid="stAppViewContainer"] button[kind="header"] svg,
