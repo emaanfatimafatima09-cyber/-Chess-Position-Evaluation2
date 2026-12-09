@@ -19,7 +19,7 @@ st.set_page_config(
 # 2. MODEL CONFIGURATION
 # =====================================================
 
-MODEL_PATH = Path(__file__).resolve().parent / "chess_extra_trees_model.joblib"
+
 
 CLASS_NAMES = [
     "Black Winning",
