@@ -389,85 +389,67 @@ def predict_position(fen):
 st.markdown("""
 
 <style>
-
-/* MAIN DASHBOARD - WHITE BACKGROUND */
 .stApp {
-    background: #FFFFFF !important;
-    color: #000000 !important;
+    background: #102820;
+    color: #F3F0E6;
 }
 
-/* MAIN AREA TEXT - BLACK */
-[data-testid="stMain"],
-[data-testid="stMain"] p,
-[data-testid="stMain"] span,
-[data-testid="stMain"] label,
-[data-testid="stMain"] li {
-    color: #000000;
-}
-
-/* SIDEBAR - DARK GREEN */
 [data-testid="stSidebar"] {
-    background: #193D32 !important;
+    background: #193D32;
 }
 
 [data-testid="stSidebar"] * {
     color: #F3F0E6;
 }
 
-/* MAIN TITLE */
 .main-title {
-    color: #102820 !important;
+    color: #C6A76B;
     font-size: 34px;
     font-weight: 800;
 }
 
 .subtitle {
-    color: #555555 !important;
+    color: #A9B9AA;
     font-size: 14px;
 }
 
-/* SECTION CARDS */
 .section-card {
-    background: #F7F7F2;
-    color: #000000;
+    background: #193D32;
     padding: 22px;
     border-radius: 15px;
-    border: 1px solid #DDDDDD;
+    border: 1px solid #456354;
     margin-bottom: 15px;
 }
 
-/* METRIC CARDS */
 .metric-card {
-    background: #F7F7F2;
+    background: #193D32;
     padding: 18px;
     border-radius: 12px;
-    border: 1px solid #DDDDDD;
+    border: 1px solid #456354;
     text-align: center;
 }
 
 .metric-title {
-    color: #444444 !important;
+    color: #A9B9AA;
     font-size: 13px;
 }
 
 .metric-value {
-    color: #102820 !important;
+    color: #C6A76B;
     font-size: 23px;
     font-weight: bold;
 }
 
-/* TEXT AREA */
 .stTextArea textarea {
-    background: #FFFFFF !important;
-    color: #000000 !important;
+    background: #F3F0E6 !important;
+    color: #102820 !important;
     border: 2px solid #C6A76B !important;
     border-radius: 10px !important;
 }
 
-/* BUTTONS */
 .stButton button {
     background: #C6A76B;
-    color: #102820 !important;
+    color: #102820;
     border-radius: 9px;
     border: none;
     font-weight: bold;
@@ -477,32 +459,33 @@ st.markdown("""
 
 .stButton button:hover {
     background: #E0C58F;
-    color: #102820 !important;
+    color: #102820;
 }
 
-/* HEADINGS */
-h1, h2, h3, h4 {
-    color: #102820 !important;
+   
+
+h2, h3 {
+    color: #C6A76B !important;
 }
 
-/* TOP HEADER */
+/* TOP WHITE HEADER */
 header[data-testid="stHeader"],
 [data-testid="stToolbar"] {
-    background-color: #FFFFFF !important;
+    background-color: #102820 !important;
 }
 
 /* INFO AND SUCCESS BOXES */
 [data-testid="stAlert"],
 [data-testid="stAlert"] > div {
-    background-color: #F7F7F2 !important;
-    border: 1px solid #DDDDDD !important;
+    background-color: #193D32 !important;
+    border: 1px solid #456354 !important;
     border-radius: 10px !important;
 }
 
 /* ALERT TEXT */
 [data-testid="stAlert"] p,
 [data-testid="stAlert"] span {
-    color: #000000 !important;
+    color: #F3F0E6 !important;
 }
 
 /* ALERT ICON */
@@ -516,12 +499,14 @@ header[data-testid="stHeader"],
     color: #F3F0E6 !important;
 }
 
-/* SPACE BETWEEN CARDS AND INFO BOX */
+/* Space between feature cards and info box */
 [data-testid="stMain"] [data-testid="stAlert"] {
     margin-top: 18px !important;
 }
 
 </style>
+
+
 
 """, unsafe_allow_html=True)
 
