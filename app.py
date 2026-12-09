@@ -382,69 +382,69 @@ def predict_position(fen):
 # =====================================================
 
 st.markdown("""
-<style>
 
+<style>
 .stApp {
-    background: #101827;
-    color: #F5F5F5;
+    background: #102820;
+    color: #F3F0E6;
 }
 
 [data-testid="stSidebar"] {
-    background: #172438;
+    background: #193D32;
 }
 
 [data-testid="stSidebar"] * {
-    color: #E8EDF5;
+    color: #F3F0E6;
 }
 
 .main-title {
-    color: #E5BD58;
+    color: #C6A76B;
     font-size: 34px;
     font-weight: 800;
 }
 
 .subtitle {
-    color: #AAB6C8;
+    color: #A9B9AA;
     font-size: 14px;
 }
 
 .section-card {
-    background: #1B2A40;
+    background: #193D32;
     padding: 22px;
     border-radius: 15px;
-    border: 1px solid #34445C;
+    border: 1px solid #456354;
     margin-bottom: 15px;
 }
 
 .metric-card {
-    background: #1B2A40;
+    background: #193D32;
     padding: 18px;
     border-radius: 12px;
-    border: 1px solid #34445C;
+    border: 1px solid #456354;
     text-align: center;
 }
 
 .metric-title {
-    color: #AAB6C8;
+    color: #A9B9AA;
     font-size: 13px;
 }
 
 .metric-value {
-    color: #E5BD58;
+    color: #C6A76B;
     font-size: 23px;
     font-weight: bold;
 }
 
 .stTextArea textarea {
-    background: #FFFFFF !important;
-    color: #111111 !important;
-    border: 2px solid #D4AF37 !important;
+    background: #F3F0E6 !important;
+    color: #102820 !important;
+    border: 2px solid #C6A76B !important;
     border-radius: 10px !important;
 }
 
 .stButton button {
-    background: #D4AF37;
-    color: #101827;
+    background: #C6A76B;
+    color: #102820;
     border-radius: 9px;
     border: none;
     font-weight: bold;
@@ -453,15 +453,15 @@ st.markdown("""
 }
 
 .stButton button:hover {
-    background: #F0CE69;
-    color: #101827;
+    background: #E0C58F;
+    color: #102820;
 }
 
 h2, h3 {
-    color: #E5BD58 !important;
+    color: #C6A76B !important;
 }
-
 </style>
+
 """, unsafe_allow_html=True)
 
 
