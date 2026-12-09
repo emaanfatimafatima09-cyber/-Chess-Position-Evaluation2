@@ -386,25 +386,11 @@ def predict_position(fen):
 # 5. CSS STYLING
 # =====================================================
 
+
 st.markdown("""
 
 <style>
-/* SIDEBAR ARROW - ALWAYS WHITE */
-[data-testid="stSidebarCollapseButton"],
-[data-testid="stSidebarCollapsedControl"],
-[data-testid="stSidebarCollapseButton"] button,
-[data-testid="stSidebarCollapsedControl"] button {
-    color: #FFFFFF !important;
-    opacity: 1 !important;
-}
 
-[data-testid="stSidebarCollapseButton"] svg,
-[data-testid="stSidebarCollapsedControl"] svg {
-    color: #FFFFFF !important;
-    fill: #FFFFFF !important;
-    stroke: #FFFFFF !important;
-    opacity: 1 !important;
-}
 .stApp {
     background: #102820;
     color: #F3F0E6;
@@ -478,13 +464,11 @@ st.markdown("""
     color: #102820;
 }
 
-   
-
 h2, h3 {
     color: #C6A76B !important;
 }
 
-/* TOP WHITE HEADER */
+/* TOP HEADER */
 header[data-testid="stHeader"],
 [data-testid="stToolbar"] {
     background-color: #102820 !important;
@@ -515,13 +499,29 @@ header[data-testid="stHeader"],
     color: #F3F0E6 !important;
 }
 
-/* Space between feature cards and info box */
+/* SPACE BETWEEN CARDS AND INFO BOX */
 [data-testid="stMain"] [data-testid="stAlert"] {
     margin-top: 18px !important;
 }
+
+/* SIDEBAR ARROW - ALWAYS WHITE */
+[data-testid="stSidebarCollapseButton"],
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="stSidebarCollapseButton"] button,
+[data-testid="stSidebarCollapsedControl"] button {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* ARROW ICON WHITE */
+[data-testid="stSidebarCollapseButton"] svg,
+[data-testid="stSidebarCollapsedControl"] svg,
+header button[kind="header"] svg {
+    filter: brightness(0) invert(1) !important;
+    opacity: 1 !important;
+}
+
 </style>
-
-
 
 """, unsafe_allow_html=True)
 
